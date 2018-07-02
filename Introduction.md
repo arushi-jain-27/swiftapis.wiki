@@ -1,7 +1,5 @@
 # Welcome to the OpenStack Swift APIs wiki!
 
-## Introduction
-
 OpenStack Swift APIs allow us to perform the CRUD (create, retrieve, update, delete) operations on the object store. These APIs are implemented as a set of Representational State Transfer (REST) web services. We can use language-specific RESTful APIs to integrate our applications with Swift. The Object Storage API supports the standard, non-serialized response format, which is the default, and both JSON and XML serialized response formats.
 
 The Object Storage system organizes data in a hierarchy, as follows:
